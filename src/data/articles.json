@@ -1,5 +1,63 @@
 [
   {
+    "id": "level3-unique-slug-1795982460389-1795982594074",
+    "title": "Living Life in the Flow: Afternoon Insights into Japanese Daily Routines",
+    "subtitle": "A glimpse into the rhythms of everyday life in Japan.",
+    "level": 3,
+    "levelName": "Level 3: Intermediate Sentences & Desires",
+    "timeOfDay": "Afternoon",
+    "publishedAt": "15:00",
+    "description": "Discover the nuances of Japanese daily life, from the afternoon tea rituals to the morning commute. Learn how words like 'te-mae' and 'makoto' paint a vivid picture of our characters' everyday routines.",
+    "byline": "By Emma Sterling, Culture Desk",
+    "introduction": "As the afternoon sun casts long shadows across the city, a sense of quiet order settles in. The bustling streets of Japan transform into a symphony of routine, punctuated by the gentle clatter of teacups and the rhythmic hum of trains. This is the essence of a typical Japanese afternoon – a time where life unfolds with a measured grace. Whether it's the familiar aroma of green tea wafting from a steaming kettle or the quiet solitude of a midday newspaper read, these mundane moments offer a captivating glimpse into the heart of Japanese society.  \n\nToday, we delve deeper into the rhythm of everyday life, exploring the language that breathes life into these routines. From the everyday household items to the cultural nuances that shape our daily activities, this exploration aims to shed light on the beauty of seemingly mundane moments in Japan.",
+    "grammarExplanation": "The use of 'te-mae' (丁寧な) and 'makoto' (真) are often used to express politeness and sincerity, respectively, in the English-language text. This is a key aspect of Japanese culture, where respect for others is an essential element of everyday life.",
+    "postIts": [
+      {
+        "id": "p-1",
+        "color": "yellow",
+        "title": "Vocabulary: 家",
+        "japanese": "家",
+        "kana": "か",
+        "romaji": "ka",
+        "english": "House",
+        "explanation": "This is the Japanese word for 'house,' essential for everyday interactions.",
+        "exampleJp": "私の家は緑色の壁と赤い屋根を持っています。",
+        "exampleEn": "My house has green walls and a red roof.",
+        "tip": "It's often helpful to think of the Japanese word 'ka' like the English word 'house' as a starting point."
+      },
+      {
+        "id": "p-2",
+        "color": "pink",
+        "title": "Vocabulary: 炊事",
+        "japanese": "炊事",
+        "kana": "き",
+        "romaji": "suki",
+        "english": "Cooking",
+        "explanation": "This term encompasses the process of preparing food from raw ingredients, often through techniques like frying, baking, or boiling.",
+        "exampleJp": "私はいつも夕飯を炊いています。",
+        "exampleEn": "I usually cook dinner every evening.",
+        "tip": "The 'suki' pronunciation is closer to the English pronunciation of the word 'cook' than the English word 'cooking' itself."
+      }
+    ],
+    "culturalInsight": "In the bustling metropolis of Tokyo, the afternoon commute offers a unique glimpse into the daily lives of millions.  The quiet hum of the train, the rhythmic clicks of commuters entering and exiting, the gentle bustle of vendors selling street food—all contribute to a sense of normalcy and daily routine. This is a unique cultural experience that offers a valuable window into the Japanese lifestyle.",
+    "quiz": {
+      "question": "Which of the following is a common activity done in the afternoon in Japan?",
+      "options": [
+        "A.  Working from home on a Friday.",
+        "B.  Going for a run in the morning.",
+        "C.  Taking a leisurely lunch break.",
+        "D.  Working late to catch the last train home."
+      ],
+      "correctAnswerIndex": "C",
+      "explanation": "Afternoon is a time for relaxing and enjoying a leisurely lunch in Japan. The Japanese concept of 'kaiseki' emphasizes enjoying the finer details of a meal. This is a cultural tradition in Japan."
+    },
+    "schemaMarkup": "```json\n{  \n  \"@context\": \"http://schema.org\",\n  \"@type\": \"Article\",\n  \"name\": \"Living Life in the Flow: Afternoon Insights into Japanese Daily Routines\",\n  \"description\": \"Discover the nuances of Japanese daily life, from the afternoon tea rituals to the morning commute. Learn how words like 'te-mae' and 'makoto' paint a vivid picture of our characters' everyday routines. This article explores the rhythm of everyday life in Japan, revealing the beauty of seemingly mundane moments. Learn about the language used to describe these routines and the cultural nuances that shape our daily activities.  \", \n  \"image\": \"imagePrompt\" \n}\n```",
+    "imagePrompt": "A detailed artistic illustration of a Japanese housewife preparing a traditional Japanese meal with her family, featuring a steaming kettle, green tea cups, and a serene background of a traditional Japanese garden.",
+    "thumbnailUrl": "/images/level3-unique-slug-1795982460389-1795982594074.jpg",
+    "thumbnailAlt": "A detailed artistic illustration of a Japanese housewife preparing a traditional Japanese meal with her family, featuring a steaming kettle, green tea cups, and a serene background of a traditional Japanese garden.",
+    "isVerified": true
+  },
+  {
     "id": "level2-ordering-coffee-1795952248475",
     "title": "Ordering Coffee in Tokyo: The Power of 'Kore o kudasai'",
     "subtitle": "Mastering simple requests for your late-morning coffee run",
