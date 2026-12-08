@@ -1,5 +1,63 @@
 [
   {
+    "id": "level1-unique-slug-1796771489516-1796771598683",
+    "title": "Your Shinkansen Ticket: A Beginner's Guide",
+    "subtitle": "Mastering Japan's Speedy Railway Network",
+    "level": 1,
+    "levelName": "Level 1: Absolute Beginner",
+    "timeOfDay": "Morning",
+    "publishedAt": "07:00",
+    "description": "This guide takes you through buying your Shinkansen ticket for the first time in Japan. You’ll learn how to navigate the station and purchase tickets with ease.",
+    "byline": "By Emma Sterling, Culture Desk",
+    "introduction": "Traveling by Shinkansen, Japan's iconic bullet train network, is a truly remarkable experience. Imagine gliding smoothly through the Japanese countryside at breathtaking speeds, or experiencing bustling urban centers in just minutes. This guide provides a step-by-step approach to buying your first Shinkansen ticket, empowering you to navigate the station and ensure a smooth travel experience. ",
+    "grammarExplanation": "Japanese grammar for beginners focuses on the basic particles and sentence structure.  Learn about subject-object-verb (SOV) sentence order and the use of particles like 'ga' and 'wa', often used for clarity. Practice using basic verbs like 'to want' (欲しい) and 'to have' (持っている).",
+    "postIts": [
+      {
+        "id": "p-vocabulary-today",
+        "color": "yellow",
+        "title": "Vocabulary: 今日",
+        "japanese": "今日は",
+        "kana": "kyou",
+        "romaji": "kyo",
+        "english": "Today",
+        "explanation": "This is a simple greeting to ask 'How's today?',  and a way to introduce your plans for the day. ",
+        "exampleJp": "今日はいい天気ですね。",
+        "exampleEn": "It's a nice day today.",
+        "tip": "Pronounce 'kyo' with a soft 'k' sound, almost as if you're saying 'kyo' like a whisper."
+      },
+      {
+        "id": "p-station-announcement",
+        "color": "pink",
+        "title": "Vocabulary:  announcements",
+        "japanese": "駅アナウンス",
+        "kana": "eki-an-an-u-n-su",
+        "romaji": "eki-an-u-n-su",
+        "english": "Station announcements",
+        "explanation": "Station announcements are a vital part of navigating the train stations.  Learn to identify and listen for announcements about trains and the station's facilities. ",
+        "exampleJp": "駅アナウンスで、次の電車が来るよ",
+        "exampleEn": "Listen to the station announcements for your next train.",
+        "tip": "Pay attention to the announcements when waiting for your train at the station."
+      }
+    ],
+    "culturalInsight": "Shinkansen travel represents the essence of Japanese efficiency. The bullet train system, while fast and modern, also prioritizes punctuality and smooth travel.  From the station's immaculate facilities to the seamless ticket-buying process, everything is planned for a seamless experience.  This dedication to efficiency is a reflection of Japanese culture, where precision and order are highly valued.",
+    "quiz": {
+      "question": "Where do you typically buy Shinkansen tickets?",
+      "options": [
+        "A. Convenience store",
+        "B. Ticket counter",
+        "C. Hotel front desk",
+        "D. Airport"
+      ],
+      "correctAnswerIndex": "B",
+      "explanation": "While you can buy tickets at some locations, the most common and efficient way to get a Shinkansen ticket is at a dedicated ticket counter at the train station."
+    },
+    "schemaMarkup": "{\"type\":\"Article\"}",
+    "imagePrompt": "A high-resolution, close-up illustration of a Shinkansen passenger seat with a detailed view of the seat and the surrounding passenger area, in the train's interior, with a focus on the sleek design and the smooth, minimal aesthetic. The image should be in a neutral color palette with a focus on the detail of the interior design of the train.  ",
+    "thumbnailUrl": "/images/level1-unique-slug-1796771489516-1796771598683.jpg",
+    "thumbnailAlt": "A high-resolution, close-up illustration of a Shinkansen passenger seat with a detailed view of the seat and the surrounding passenger area, in the train's interior, with a focus on the sleek design and the smooth, minimal aesthetic. The image should be in a neutral color palette with a focus on the detail of the interior design of the train.  ",
+    "isVerified": true
+  },
+  {
     "id": "level5-embracing-imperfection-1796724016356",
     "title": "Embracing Imperfection: Understanding Wabi-Sabi at Night",
     "subtitle": "How Japanese aesthetics find beauty in the transient and humble",
