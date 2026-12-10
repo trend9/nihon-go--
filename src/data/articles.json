@@ -1,5 +1,63 @@
 [
   {
+    "id": "level4-unique-slug-1796924828617-1796924979839",
+    "title": "Navigating Everyday Life in Japan: A Guide to Evening Routines",
+    "subtitle": "Unlocking Japanese daily life by mastering household items and routines",
+    "level": 4,
+    "levelName": "Level 4: Upper-Intermediate Business & Conditional logic",
+    "timeOfDay": "Evening",
+    "publishedAt": "19:00",
+    "description": "Learn the intricacies of Japanese daily life, from the preparation of dinner to the winding down routine, by understanding the everyday rhythm of a Japanese household. This article delves into the routines and habits of Japanese people, focusing on the intricacies of daily life in the evening.",
+    "byline": "By Emma Sterling, Culture Desk",
+    "introduction": "Imagine stepping into a quiet Japanese home in the late evening.  The air might be filled with the comforting scent of simmering soy sauce and simmering noodles.  You might hear the soft hum of the television as it plays a familiar Japanese drama, and perhaps the clinking of glasses as a couple enjoys a cup of tea.   This is a snapshot into the heart of Japanese life.  But beyond the comforting sounds and sights, lies a complex web of routines that shape the everyday life of the Japanese.",
+    "grammarExplanation": "This article will focus on grammar elements relevant to describing daily routines and household items.  Pay attention to the use of present tense verbs, the formation of negative sentences, and the application of specific grammatical constructions to convey the context of the routine.  For example, we will use the past tense to discuss historical routines, the present tense to describe ongoing routines, and the future tense to anticipate future routines.  Further, we will utilize the use of honorifics, such as -san, to address people and add a sense of formality to the language.",
+    "postIts": [
+      {
+        "id": "p1",
+        "color": "yellow",
+        "title": "Vocabulary:  Evening",
+        "japanese": "夕方",
+        "kana": "Yoi-tsuka",
+        "romaji": "Yoi-tsuka",
+        "english": "Evening",
+        "explanation": "Evening is a crucial concept in Japanese life. This vocabulary card explains how Japanese people utilize the term 'evening' as a part of daily routines. Pay attention to the difference between 'evening' and 'night' and use them appropriately.",
+        "exampleJp": "今日は夕方、映画を見ます",
+        "exampleEn": "I'm going to see a movie this evening.",
+        "tip": "Evening in Japanese can be described as  夕方 (yū-tsuka) or 夕食 (yu-suku) depending on the specific context."
+      },
+      {
+        "id": "p2",
+        "color": "pink",
+        "title": "Vocabulary: Kitchen",
+        "japanese": "キッチン",
+        "kana": "Kichkin",
+        "romaji": "Kitchen",
+        "english": "Kitchen",
+        "explanation": "The kitchen is a central space in Japanese homes, where meals are prepared and enjoyed. This vocabulary card provides a basic understanding of the Japanese word for the kitchen. Pay attention to the use of formal and informal terms, and ensure you use them appropriately. ",
+        "exampleJp": "夕食、キッチンで食べます",
+        "exampleEn": "I'll have dinner in the kitchen.",
+        "tip": "It is important to address a person in your family by using -san or -kun, to show respect, especially when speaking about their household chores."
+      }
+    ],
+    "culturalInsight": "Beyond the everyday routines, Japanese culture places a strong emphasis on the concept of ‘wabi-sabi,’ meaning finding beauty in imperfection. This philosophy is evident in many aspects of daily life, from the carefully curated simplicity of a minimalist home to the appreciation of natural aesthetics in the environment.  Learning to appreciate the beauty in the ordinary and the imperfections of everyday life is key to understanding the true essence of Japanese culture.",
+    "quiz": {
+      "question": "Which activity is generally done in the evening in Japanese homes?",
+      "options": [
+        "Eating breakfast",
+        "Reading the newspaper",
+        "Cooking dinner",
+        "Watching television"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Cooking dinner is a common evening activity in Japanese homes.  Eating breakfast and reading the newspaper typically occur earlier in the morning."
+    },
+    "schemaMarkup": "{\"@context\": \"http://schema.org/\", \"@type\": \"Article\", \"name\": \"Navigating Everyday Life in Japan: A Guide to Evening Routines\", \"description\": \"Learn the intricacies of Japanese daily life, from the preparation of dinner to the winding down routine, by understanding the everyday rhythm of a Japanese household. This article delves into the routines and habits of Japanese people, focusing on the intricacies of daily life in the evening.\", \"image\": \"https://example.com/image.jpg\" }",
+    "imagePrompt": "A serene living room with traditional Japanese tatami mats, featuring a soft light illuminating a tea-filled ceramic cup on a low table, showcasing a peaceful evening atmosphere in Japan.",
+    "thumbnailUrl": "/images/level4-unique-slug-1796924828617-1796924979839.jpg",
+    "thumbnailAlt": "A serene living room with traditional Japanese tatami mats, featuring a soft light illuminating a tea-filled ceramic cup on a low table, showcasing a peaceful evening atmosphere in Japan.",
+    "isVerified": true
+  },
+  {
     "id": "level3-navigating-kyoto-1796869900432",
     "title": "Navigating Kyoto: Expressing Where You Want to Go",
     "subtitle": "Using '~tai' to smoothly share your travel wishes",
