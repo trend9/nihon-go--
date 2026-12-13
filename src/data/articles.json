@@ -1,5 +1,63 @@
 [
   {
+    "id": "level3-unique-slug-1797146530318-1797146663843",
+    "title": "Learning the Language of Seasons: Writing with Weather in Japanese Letters",
+    "subtitle": "For Intermediate Learners",
+    "level": 3,
+    "levelName": "Level 3: Intermediate Sentences & Desires",
+    "timeOfDay": "Afternoon",
+    "publishedAt": "15:00",
+    "description": "This article explores the art of writing with seasonal greetings and weather updates in Japanese letters. Level 3 learners will learn how to express themselves in a nuanced way, building on the foundations of sentence structure and expressing desires for different seasons. ",
+    "byline": "By Emma Sterling, Culture Desk",
+    "introduction": "In the quiet moments of a day spent writing, a touch of nature's beauty can often be found. While words themselves might feel like the foundation of any letter, understanding the nuances of the seasons and how we express them in Japanese can offer a new depth to your writing. Consider this an invitation to explore a world of subtle shifts in temperature, humidity, and the feeling of a gentle breeze. This is how we connect with the beauty of everyday life, and how we can express those feelings in our writing.",
+    "grammarExplanation": "Japanese sentence structure is built around subject-object-verb (SOV) order, emphasizing the verb in the sentence.  This article will focus on how to use seasonal words and phrases in sentences,  moving from simple sentences to expressing desires for the weather. By practicing this, learners will learn to use these skills to express different ideas and desires.",
+    "postIts": [
+      {
+        "id": "p-vocabulary-today",
+        "color": "blue",
+        "title": "Vocabulary: 今日",
+        "japanese": "今日は",
+        "kana": "kyou",
+        "romaji": "kyou",
+        "english": "Today",
+        "explanation": "This is the basic greeting of the day. It is used in all situations when talking about the current day. ",
+        "exampleJp": "今日はいい天気ですね",
+        "exampleEn": "It's a nice day today.",
+        "tip": "Pronounce it as 'kyou' and remember it is used to introduce a topic. "
+      },
+      {
+        "id": "p-weather-update",
+        "color": "pink",
+        "title": "Vocabulary: 晴れ",
+        "japanese": "晴れ",
+        "kana": "hare",
+        "romaji": "hare",
+        "english": "Sunny",
+        "explanation": "Sunny days are often associated with warmth, a feeling of joy, and a relaxed vibe. ",
+        "exampleJp": "今日は晴れだ",
+        "exampleEn": "It's a sunny day today.",
+        "tip": "This is a casual way to say it, but remember to use it in a casual setting."
+      }
+    ],
+    "culturalInsight": "In Japanese culture, the weather holds a special place.  The seasons are often seen as a time for reflection and for new beginnings.  Expressing weather in writing allows for a more nuanced and heartfelt approach to communication.  Just as the seasons change, our language and expressions reflect this dynamic, allowing for a more nuanced and heartfelt approach to writing, especially when talking about feelings. Learning how to express the weather can deepen your understanding of the Japanese culture.",
+    "quiz": {
+      "question": "Which of these phrases is NOT a common way to express the weather in Japanese?",
+      "options": [
+        "今日は晴天だ",
+        "今日は雨だ",
+        "今日は寒天だ",
+        "今日は風が吹く"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "A is a good example of how to express the weather in a clear, simple way, and this is often the basis for learning about more complex expressions."
+    },
+    "schemaMarkup": "{\"type\":\"Article\"}",
+    "imagePrompt": "A detailed artistic image prompt (e.g., 'A vintage monochrome illustration of a sushi chef in Tokyo)' ",
+    "thumbnailUrl": "/images/level3-unique-slug-1797146530318-1797146663843.jpg",
+    "thumbnailAlt": "A detailed artistic image prompt (e.g., 'A vintage monochrome illustration of a sushi chef in Tokyo)' ",
+    "isVerified": true
+  },
+  {
     "id": "level2-ordering-coffee-1797097796365",
     "title": "Ordering Coffee in Tokyo: The Power of 'Kore o kudasai'",
     "subtitle": "Mastering simple requests for your late-morning coffee run",
