@@ -1,5 +1,59 @@
 [
   {
+    "id": "level2-unique-slug-1797680078403-1797680236983",
+    "title": "Souvenir Shopping in Kyoto: Prices & Phrases",
+    "subtitle": "Your shopping guide for the perfect souvenirs",
+    "level": 2,
+    "levelName": "Level 2: Basic Words & Short Requests",
+    "timeOfDay": "Late-Morning",
+    "publishedAt": "11:30",
+    "description": "Embark on a shopping journey through Kyoto, where traditional crafts and vibrant souvenirs await.  This guide will help you navigate the bustling markets, make the right purchases, and ask for prices with confidence. ",
+    "byline": "By Emma Sterling, Culture Desk",
+    "introduction": "Kyoto, the heart of Japan's cultural treasures, is a shopper's paradise. From traditional crafts to stunning ceramics, the city is brimming with souvenirs to mark your trip. But navigating the shops and confidently striking the right price can be a challenge. Fear not, fellow traveler! This guide walks you through the basics of shopping in Kyoto, equipping you with the vocabulary and confidence to secure your perfect souvenir.  \n\n'今日はいい買い物がしたい' (Today I'd like to shop well).  \n'価格を知りたい' (Tell me the price) -  is a phrase you'll be saying often.\n\nLet's begin!",
+    "grammarExplanation": "This guide uses a simple sentence structure focused on clear and concise language.  Simple verbs and basic grammar are used.  The focus is on practical communication.  English uses word order differently from Japanese, and this guide uses that as a learning opportunity.",
+    "postIts": [
+      {
+        "id": "p-vocabulary-souvenir-1",
+        "color": "pink",
+        "title": "Vocabulary: Souvenirs",
+        "japanese": "Souvenir",
+        "kana": "Souvenir",
+        "romaji": "Souvenir",
+        "english": "Souvenir",
+        "explanation": "A souvenir is a gift or memento of a place, event, or person you visited. \n\n  * **Souvenir** (お土産,  sou-gen) - this is the general term. ",
+        "exampleJp": "お土産を買いましょう",
+        "exampleEn": "Let's buy souvenirs.",
+        "tip": "For a souvenir, try saying 'souvenir' (お土産) or 'souvenir' (お土産) as a starting point.  If you're looking for something specific, try using a few words to describe what you're looking for.  "
+      },
+      {
+        "id": "p-vocabulary-prices-1",
+        "color": "green",
+        "title": "Vocabulary: Prices",
+        "japanese": "値段",
+        "kana": "Nema",
+        "romaji": "Nemā",
+        "english": "Price",
+        "explanation": "When asking about the price of something, use '値段' (nema). This phrase is often used in a polite manner, like 'Can you tell me the price?'",
+        "exampleJp": "価格を教えてください",
+        "exampleEn": "Could you please tell me the price?",
+        "tip": "To politely ask for prices, use this phrase: '値段を教えてください' (Nema o shiwake kudasai).  "
+      }
+    ],
+    "culturalInsight": "Kyoto is a city steeped in tradition.   Traditional crafts, from beautiful ceramics to intricately-crafted wooden sculptures, are a hallmark of the city.  When shopping, be respectful of these traditions.  Even when bargaining, be mindful of Japanese etiquette and avoid being overly aggressive.  A gentle smile and a polite 'ありがとう' (arigatou) can go a long way.  Remember, it's not about winning a deal, but about enjoying the experience.  \n\n\n\n\n",
+    "quiz": {
+      "question": "What is the correct Japanese translation of 'I want to buy souvenirs'?",
+      "answerIndex": [
+        "お土産を買いたい"
+      ],
+      "explanation": "The correct answer is 'お土産を買いたい' (Omiyage o katitai). This translates to 'I want to buy souvenirs' .  "
+    },
+    "schemaMarkup": "{\"type\":\"Article\",\"headline\":\"Souvenir Shopping in Kyoto: Prices & Phrases\",\"description\":\"Embark on a shopping journey through Kyoto, where traditional crafts and vibrant souvenirs await. This guide will help you navigate the bustling markets, make the right purchases, and ask for prices with confidence.  \",\"image\":\"souvenir-shopping-in-kyoto.jpg\",\"keywords\":[\"Kyoto\", \"souvenirs\", \"travel\", \"Japan\"]}",
+    "imagePrompt": "A beautiful vintage illustration of a bustling market in Kyoto with people browsing and buying souvenirs, a Japanese calligraphy banner hanging nearby",
+    "thumbnailUrl": "/images/level2-unique-slug-1797680078403-1797680236983.jpg",
+    "thumbnailAlt": "A beautiful vintage illustration of a bustling market in Kyoto with people browsing and buying souvenirs, a Japanese calligraphy banner hanging nearby",
+    "isVerified": true
+  },
+  {
     "id": "level1-greeting-the-sun-1797653003945",
     "title": "Greeting the Sun: The Art of Ohayou Gozaimasu",
     "subtitle": "How a simple morning phrase connects people in Japan",
