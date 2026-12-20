@@ -1,5 +1,63 @@
 [
   {
+    "id": "level2-unique-slug-1797767017415-1797767139053",
+    "title": "Your Morning Coffee: Ordering Like a Pro in Japan",
+    "subtitle": "A guide for English speakers navigating Japanese cafes.",
+    "level": 2,
+    "levelName": "Level 2: Basic Words & Short Requests",
+    "timeOfDay": "Late-Morning",
+    "publishedAt": "11:30",
+    "description": "Learn to order coffee like a local in Japan with this beginner's guide to cafe etiquette. From basic phrases to requesting special orders, get your caffeine fix with confidence.",
+    "byline": "By Emma Sterling, Culture Desk",
+    "introduction": "Picture this: you've just finished your morning jog in Shibuya and are craving a strong espresso. You walk into a quaint café in the bustling city. The air is filled with the aroma of freshly ground beans, and the chatter of locals in a soft murmur. Ordering coffee in Japan is an art in itself, a dance between politeness and directness. This guide will equip you with the necessary vocabulary to navigate this unique experience. Whether you're a caffeine devotee or just curious to explore Japanese culture, let's delve into the world of ordering coffee in Japan.",
+    "grammarExplanation": "This article covers basic grammar for ordering coffee in Japanese, focusing on sentence structure and casual conversation. We’ll see how Japanese grammar differs from English, particularly with the use of particles and politeness levels. This article assumes a basic understanding of Japanese, with some context for English speakers. ",
+    "postIts": [
+      {
+        "id": "p-vocabulary-1",
+        "color": "yellow",
+        "title": "Vocabulary: 今日",
+        "japanese": "今日は",
+        "kana": "kyou wa",
+        "romaji": "Kyō wa",
+        "english": "Today",
+        "explanation": "How to say 'Today' in Japanese.  You might use this when ordering your coffee for the day.",
+        "exampleJp": "今日は、コーヒーを、ください。(Kyō wa, kohii o kudasai.)",
+        "exampleEn": "I'd like a coffee today, please.",
+        "tip": "You can also use this in formal contexts, such as when making an appointment."
+      },
+      {
+        "id": "p-vocabulary-2",
+        "color": "pink",
+        "title": "Vocabulary: お願い",
+        "japanese": "お願い",
+        "kana": "onegai",
+        "romaji": "Onegai",
+        "english": "Please",
+        "explanation": "This is an important word for asking for something politely in Japanese. You'll find it used in many situations.",
+        "exampleJp": "コーヒーをください、お願い。(Kohi o kudasai, onegai.)",
+        "exampleEn": "Could you please get me a coffee, please?",
+        "tip": "Use this word when asking for something like a coffee or a taxi."
+      }
+    ],
+    "culturalInsight": "A cultural sidebar on Japanese cafe etiquette",
+    "quiz": {
+      "question": "What is the polite way to ask for a coffee in Japanese?",
+      "options": [
+        "Kafee",
+        "Kohi",
+        "Konnichiwa",
+        "Itadakimasu"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The correct answer is 'Kohi'. 'Kafee' is a slang term and not how you would politely ask for a coffee. 'Konnichiwa' is a Japanese greeting, and 'Itadakimasu' is a phrase used before a meal, not for coffee."
+    },
+    "schemaMarkup": "{\"@context\": \"https://schema.org/\", \"@type\": \"Article\", \"name\": \"Your Morning Coffee: Ordering Like a Pro in Japan\", \"description\": \"Learn to order coffee like a local in Japan with this beginner's guide to cafe etiquette. From basic phrases to requesting special orders, get your caffeine fix with confidence.\", \"author\": { \"@type\": \"Person\", \"name\": \"Emma Sterling\" }, \"publisher\": { \"@type\": \"Organization\", \"name\": \"Your Publishing Company\" }, \"datePublished\": \"2023-10-26T11:30:00+09:00\" , \"mainEntityOfPage\": \"https://yourwebsite.com/japanese-cafe-guide\" , \"image\": \"https://yourwebsite.com/coffee-cafe-image.jpg\" , \"keywords\": \"coffee, cafe, Japan, ordering, etiquette, language learning, guide\" , \"readingTime\": \"3\" }",
+    "imagePrompt": "A Japanese cafe interior with a barista and a customer. A warm light source and a modern design. The background should have a Tokyo skyline. ",
+    "thumbnailUrl": "/images/level2-unique-slug-1797767017415-1797767139053.jpg",
+    "thumbnailAlt": "A Japanese cafe interior with a barista and a customer. A warm light source and a modern design. The background should have a Tokyo skyline. ",
+    "isVerified": true
+  },
+  {
     "id": "level1-greeting-the-sun-1797738601491",
     "title": "Greeting the Sun: The Art of Ohayou Gozaimasu",
     "subtitle": "How a simple morning phrase connects people in Japan",
