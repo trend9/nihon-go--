@@ -1,5 +1,63 @@
 [
   {
+    "id": "level1-unique-slug-1797987967936-1797988086601",
+    "title": "Asking for Directions in the Tokyo Subway: A Beginner's Guide",
+    "subtitle": "Navigating the bustling underground networks with confidence.",
+    "level": 1,
+    "levelName": "Level 1: Absolute Beginner",
+    "timeOfDay": "Morning",
+    "publishedAt": "07:00",
+    "description": "This article is a guide for English-speaking learners to navigate the Tokyo subway system.  With a few simple phrases and a bit of practice, you'll be confidently asking for directions in no time! We'll cover everything from basic greetings to specific subway line inquiries.  Start your journey to mastering the Japanese language today.",
+    "byline": "By Emma Sterling, Culture Desk",
+    "introduction": "Welcome to Tokyo!  The city’s subway system is a marvel of efficiency and convenience.  While navigating the city on foot or by bus is a wonderful experience, being able to get around by subway will unlock a whole new level of exploration.   But, if you're a beginner, getting around the city on the subway can feel daunting! Don't worry, this guide will help you learn the basics.  Today, we'll focus on asking for directions in a subway station.  Let's start with a quick look at Japanese culture and etiquette before diving into the steps.",
+    "grammarExplanation": "This article uses a straightforward, conversational style of English.  Grammar rules for this level are basic.  For example, you will learn the basics of Japanese sentence structure.  It's important to practice speaking and listening with a Japanese tutor or native speaker.  Don't be afraid to make mistakes!  The more you practice, the more confident you will become.",
+    "postIts": [
+      {
+        "id": "p1",
+        "color": "yellow",
+        "title": "Vocabulary: 今日の",
+        "japanese": "今日は",
+        "kana": "kyou wa",
+        "romaji": "kyou wa",
+        "english": "Today",
+        "explanation": "This is used to ask for directions or talk about the current day.  Start building your vocabulary by learning common words and phrases.",
+        "exampleJp": "今日、駅はどこですか？",
+        "exampleEn": "Where is the station today?",
+        "tip": "Say this phrase in Japanese to ask the question about the current day."
+      },
+      {
+        "id": "p2",
+        "color": "pink",
+        "title": "Vocabulary: 駅",
+        "japanese": "駅",
+        "kana": "eki",
+        "romaji": "eki",
+        "english": "Station",
+        "explanation": "A station is a place where trains stop. Learn this word to ask for directions and get information about trains.",
+        "exampleJp": "駅はどこですか?",
+        "exampleEn": "Where is the station?",
+        "tip": "This word is often used in Japanese when talking about transportation."
+      }
+    ],
+    "culturalInsight": "Getting around in Tokyo without knowing the language can feel overwhelming. However, the Japanese culture places a high value on respect and politeness.  Don't be afraid to use a translator app or ask a Japanese friend for help. It is a sign of respect to be mindful of the local customs, such as bowing or saying 'Arigatou' (thank you) after receiving assistance. ",
+    "quiz": {
+      "question": "Where do you find directions to your destination in a subway station?",
+      "options": [
+        "a) the station entrance",
+        "b) the subway map",
+        "c) the vending machines",
+        "d) a small kiosk"
+      ],
+      "correctAnswerIndex": "b",
+      "explanation": "The subway map is your best friend! It will show you the different lines, stops, and directions. Don't be afraid to explore the maps!"
+    },
+    "schemaMarkup": "{'@context': 'https://schema.org/', 'type': 'Article', 'headline': 'Asking for Directions in the Tokyo Subway: A Beginner's Guide', 'description': 'This article is a guide for English-speaking learners to navigate the Tokyo subway system.  With a few simple phrases and a bit of practice, you'll be confidently asking for directions in no time! We'll cover everything from basic greetings to specific subway line inquiries.  Start your journey to mastering the Japanese language today.', 'datePublished': '2023-10-26T07:00:00Z', 'author': 'Emma Sterling'}",
+    "imagePrompt": "A photo of a busy Tokyo subway station with a map and a passenger looking confused.  The image will include vibrant colors and a blend of traditional and modern design elements.",
+    "thumbnailUrl": "/images/level1-unique-slug-1797987967936-1797988086601.jpg",
+    "thumbnailAlt": "A photo of a busy Tokyo subway station with a map and a passenger looking confused.  The image will include vibrant colors and a blend of traditional and modern design elements.",
+    "isVerified": true
+  },
+  {
     "id": "level5-embracing-imperfection-1797972371417",
     "title": "Embracing Imperfection: Understanding Wabi-Sabi at Night",
     "subtitle": "How Japanese aesthetics find beauty in the transient and humble",
