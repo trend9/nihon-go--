@@ -1,5 +1,63 @@
 [
   {
+    "id": "level3-unique-slug-1798192734255-1798192815125",
+    "title": "Cheers! Celebrating Colleagues in Japanese",
+    "subtitle": "A guide to toast expressions and congratulations in the afternoon",
+    "level": 3,
+    "levelName": "Level 3: Intermediate Sentences & Desires",
+    "timeOfDay": "Afternoon",
+    "publishedAt": "15:00",
+    "description": "Learn the art of congratulating colleagues and expressing thanks in Japanese!  This article covers the nuances of toast expressions, appropriate scenarios, and insightful cultural insights.",
+    "byline": "By Emma Sterling, Culture Desk",
+    "introduction": "Congratulations are in order! Whether you're celebrating a work promotion, a successful project, or just a general good job well done, knowing how to express your gratitude and offer a toast in Japanese can make a big difference. While there are many ways to express appreciation in English, there's a depth and nuance in Japanese that can truly add a special touch to any celebration. This article provides a comprehensive guide to Japanese toast expressions, offering tips on the right words to use and the appropriate situations to offer a toast.  From the elegant to the casual, you'll be able to express your sincere congratulations and celebrate in a way that truly resonates with your colleagues.",
+    "grammarExplanation": "Japanese sentence structure often prioritizes subject-object-verb (SOV) order, with emphasis on politeness and formality. However, there are nuanced grammatical elements to explore, such as verb conjugations and honorifics, which significantly influence how you convey your message. This article will guide you through these intricacies, ensuring your expressions are both accurate and impactful.",
+    "postIts": [
+      {
+        "id": "p1",
+        "color": "yellow",
+        "title": "Vocabulary:  Today",
+        "japanese": "今日",
+        "kana": "Kyō",
+        "romaji": "Kyō",
+        "english": "Today",
+        "explanation": "This simple word sets the stage for any occasion. Use it when addressing someone or talking about the present moment.",
+        "exampleJp": "今日はいい天気ですね。",
+        "exampleEn": "It's a nice day today.",
+        "tip": "The most common way to say 'today' in Japanese is '今日' (Kyō). It's a simple word with a lot of flexibility."
+      },
+      {
+        "id": "p2",
+        "color": "pink",
+        "title": "Vocabulary:  Thank you",
+        "japanese": "ありがとうございます",
+        "kana": "Arigatou gozaimasu",
+        "romaji": "Arigatou gozaimasu",
+        "english": "Thank you",
+        "explanation": "A crucial phrase for expressing gratitude in Japanese, this phrase offers a sincere and appropriate expression of appreciation.",
+        "exampleJp": "お礼を申し上げます。",
+        "exampleEn": "I would like to express my thanks.",
+        "tip": "In formal situations, the expression 'Arigatou gozaimasu' is appropriate. In informal settings, you might also use 'Arigatou' (Thank you). "
+      }
+    ],
+    "culturalInsight": "Toasting is a deeply ingrained tradition in Japanese society. It is seen as a way to show respect and appreciation for others, and to build stronger relationships. In the workplace, offering a toast during a team meeting or celebration is considered a sign of good teamwork and camaraderie. It's also a way to show respect to your colleagues, especially those who have been working hard for the team's success.",
+    "quiz": {
+      "question": "What is a common way to say 'thank you' in Japanese?",
+      "answerIndex": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "answer": "Arigatou gozaimasu",
+      "explanation": "The correct answer is 'Arigatou gozaimasu'. This phrase is used to express gratitude in a formal and respectful setting."
+    },
+    "schemaMarkup": "<script type=\"application/ld+json\">{\n  \"@context\": \"https://schema.org/\"\n,\n  \"@type\": \"Article\",\n  \"headline\": \"Cheers! Celebrating Colleagues in Japanese\",\n  \"description\": \"Learn the art of congratulating colleagues and expressing thanks in Japanese!  This article covers the nuances of toast expressions, appropriate scenarios, and insightful cultural insights.\",\n  \"keywords\": [\n    \"Japanese\", \"Toast\", \"Congratulation\", \"Culture\"\n  ]\n}\n</script>",
+    "imagePrompt": "A group of colleagues in a Japanese office, gathered for a celebration.  A single glass of sake is held by one of the participants, surrounded by smiling faces.",
+    "thumbnailUrl": "/images/level3-unique-slug-1798192734255-1798192815125.jpg",
+    "thumbnailAlt": "A group of colleagues in a Japanese office, gathered for a celebration.  A single glass of sake is held by one of the participants, surrounded by smiling faces.",
+    "isVerified": true
+  },
+  {
     "id": "level2-ordering-coffee-1798160887335",
     "title": "Ordering Coffee in Tokyo: The Power of 'Kore o kudasai'",
     "subtitle": "Mastering simple requests for your late-morning coffee run",
