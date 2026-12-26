@@ -1,5 +1,63 @@
 [
   {
+    "id": "level1-japanese-business-meeting-1798277493241",
+    "title": "Polishing Your Business Proposal: Mastering Polite Requests in Japanese Corporate Meetings",
+    "subtitle": "A Beginner's Guide to Building Professional Relationships in the Japanese Workplace",
+    "level": 1,
+    "levelName": "Level 1: Absolute Beginner",
+    "timeOfDay": "Morning",
+    "publishedAt": "07:00",
+    "description": "Learn the art of crafting polite business requests in a Japanese corporate setting. This beginner's guide will provide valuable insights and vocabulary to build trust and forge professional relationships.",
+    "byline": "By Emma Sterling, Culture Desk",
+    "introduction": "Entering the world of Japanese corporate culture can be daunting for anyone, especially beginners.  Even seemingly simple requests can become complex affairs,  but mastering the art of polite communication can unlock doors to greater understanding and success.  The Japanese business world prioritizes respect and courtesy, and mastering this subtle art allows you to move through the corporate world with grace and confidence.  This article will provide you with a foundational understanding of polite business requests, covering essential vocabulary and practical tips.  As you navigate the language barrier, remember that even a well-constructed phrase can hold a deeper meaning. In this guide, we'll explore the subtle nuances that make Japanese business communication so unique, helping you navigate the intricacies of this fascinating world.",
+    "grammarExplanation": "While Japanese grammar is complex, it is built around a hierarchy of politeness, formality, and context.  This article focuses on basic politeness and how to apply it in various business settings.  We'll explore common grammatical structures and phrases, with emphasis on how they change depending on the formality of the situation.",
+    "postIts": [
+      {
+        "id": "p1",
+        "color": "green",
+        "title": "Vocabulary: 挨拶 (Gajik)",
+        "japanese": "こんにちは (Konnichiwa)",
+        "kana": "Konnichiwa",
+        "romaji": "Konnichiwa",
+        "english": "Hello",
+        "explanation": "A basic greeting that can be used in any situation.  It's a great starting point for building connections and showing respect.",
+        "exampleJp": "こんにちは、 (Konnichiwa,  )  -  Excuse me,  (I am here, to request something).",
+        "exampleEn": "Hello,  (I am here, to request something).",
+        "tip": "Say 'Konnichiwa' when addressing someone for the first time, or before asking a question."
+      },
+      {
+        "id": "p2",
+        "color": "blue",
+        "title": "Vocabulary: 依頼 (Kōri)",
+        "japanese": "依頼 (Irai)",
+        "kana": "Irai",
+        "romaji": "Irai",
+        "english": "Request",
+        "explanation": "This is a formal way to request something.  Remember that formality plays a vital role in Japanese business communication.",
+        "exampleJp": "私に依頼を please. (Nan ni Irai o o-request.  I need a help).",
+        "exampleEn": "Please give me a request.",
+        "tip": "Use this word in your requests, or if you're seeking assistance."
+      }
+    ],
+    "culturalInsight": "A Japanese company's office is a world apart from Western workspaces.  The emphasis on politeness and respect is ingrained in their culture.  In a meeting, the host will likely start with a formal greeting, and then proceed to a more relaxed tone.  The Japanese are sensitive to nonverbal cues, so it's important to observe their body language and tone of voice.  Always show respect for your colleagues and superiors, and maintain a polite and professional demeanor at all times.",
+    "quiz": {
+      "question": "When you request something in Japanese, what is the correct term?",
+      "options": [
+        "要求 (Yōi)",
+        "依頼 (Kōri)",
+        "提案 (Tenkai)",
+        "挨拶 (Gajik)"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The correct answer is '依頼 (Kōri)'. This word means 'request' and is used in formal settings to request something from someone. While other words exist, '依頼' is the most commonly used in business settings."
+    },
+    "imagePrompt": "A high-resolution photograph of a businessman standing before a board room table, wearing a tailored suit with a respectful expression.",
+    "schemaMarkup": "{\"@context\": \"https://schema.org/\",\"@type\": \"Article\", \"headline\": \"Polishing Your Business Proposal: Mastering Polite Requests in Japanese Corporate Meetings\", \"description\": \"Learn the art of crafting polite business requests in a Japanese corporate setting. This beginner's guide will provide valuable insights and vocabulary to build trust and forge professional relationships.  \", \"author\": \"Emma Sterling\", \"dateCreated\": \"2023-07-05T07:00:00Z\", \"publisher\": \"Learn Japanese\", \"keywords\": \"japanese business, japanese culture, business etiquette, corporate meetings\", \"mainEntity\": \"Article\" }",
+    "thumbnailUrl": "/images/level1-japanese-business-meeting-1798277493241.jpg",
+    "thumbnailAlt": "A high-resolution photograph of a businessman standing before a board room table, wearing a tailored suit with a respectful expression.",
+    "isVerified": true
+  },
+  {
     "id": "level5-embracing-imperfection-1798246761577",
     "title": "Embracing Imperfection: Understanding Wabi-Sabi at Night",
     "subtitle": "How Japanese aesthetics find beauty in the transient and humble",
