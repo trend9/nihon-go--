@@ -1,5 +1,63 @@
 [
   {
+    "id": "level1-unique-slug-1798399777688-1798399836675",
+    "title": "Checking In: Your First Ryokan Experience",
+    "subtitle": "Navigating Traditional Inn Etiquette",
+    "level": 1,
+    "levelName": "Level 1: Absolute Beginner",
+    "timeOfDay": "Morning",
+    "publishedAt": "07:00",
+    "description": "This article introduces the unique world of traditional Japanese inns, or Ryokans. It covers the basics of checking in and dining etiquette, perfect for those new to the Ryokan experience. ",
+    "byline": "By Emma Sterling, Culture Desk",
+    "introduction": "Imagine stepping into a world of tatami mats, sliding doors, and quiet serenity. Welcome to the world of Ryokans, a traditional Japanese inn offering a unique blend of history, comfort, and cultural immersion. This article is your guide to navigating your first Ryokan experience, from checking in to understanding the simple yet important etiquette of dining. Let’s dive into this journey of Japanese hospitality, one step at a time.",
+    "grammarExplanation": "Japanese grammar is based on a subject-object-verb (SOV) structure, similar to Korean and Chinese. Verbs typically come after the subject, and particles are used to indicate relationships between nouns and other elements.  The use of honorifics is common and varies depending on age, gender, and social context.  For example,  -san,  -kun, -sama are common honorifics used with family members, peers, and superiors, respectively. ",
+    "postIts": [
+      {
+        "id": "p1-1798399777688",
+        "color": "yellow",
+        "title": "Vocabulary:  チェックイン",
+        "japanese": "チェックイン",
+        "kana": "chekkin",
+        "romaji": "chekkin",
+        "english": "Check-in",
+        "explanation": "This is the Japanese term for checking in at a Ryokan.  It's a simple yet essential step.",
+        "exampleJp": "旅館でチェックインをします",
+        "exampleEn": "I check in at the Ryokan.",
+        "tip": "The staff at the Ryokan will often ask about your name and the room you have reserved. It's important to be prepared with your information to make the check-in process smooth."
+      },
+      {
+        "id": "p2-1798399777688",
+        "color": "pink",
+        "title": "Vocabulary:  食事",
+        "japanese": "食事",
+        "kana": "seishi",
+        "romaji": "shi",
+        "english": "Dinner",
+        "explanation": "The Ryokan's meal is considered the highlight of the stay. There's an elaborate system in place that ensures you have a delicious, satisfying meal.",
+        "exampleJp": "旅館で食事をする",
+        "exampleEn": "You'll have dinner at the Ryokan.",
+        "tip": "Dining etiquette in Japan is very important. You will often need to wait for the other guests to finish their meals before you are allowed to start. Be patient and respectful, and you'll be rewarded with a delicious meal."
+      }
+    ],
+    "culturalInsight": "Beyond the traditional design and serene atmosphere, Ryokans offer a unique cultural immersion. The communal dining room, called the ‘shojin ryori’ is often filled with a traditional atmosphere where guests can share a meal with other travelers. Learning a few simple phrases in Japanese can help you connect with local people and enhance your experience.",
+    "quiz": {
+      "question": "What is the Japanese word for 'check-in' at a Ryokan?",
+      "options": [
+        "チェックイン",
+        "食事",
+        "旅館",
+        "夕食"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The Japanese word for 'check-in' at a Ryokan is 'チェックイン' (chekkin). "
+    },
+    "schemaMarkup": "{\"type\":\"Article\"}",
+    "imagePrompt": "A close-up photo of a tatami mat in a traditional Japanese Ryokan, with a single cherry blossom on the floor. ",
+    "thumbnailUrl": "/images/level1-unique-slug-1798399777688-1798399836675.jpg",
+    "thumbnailAlt": "A close-up photo of a tatami mat in a traditional Japanese Ryokan, with a single cherry blossom on the floor. ",
+    "isVerified": true
+  },
+  {
     "id": "level5-embracing-imperfection-1798375674745",
     "title": "Embracing Imperfection: Understanding Wabi-Sabi at Night",
     "subtitle": "How Japanese aesthetics find beauty in the transient and humble",
