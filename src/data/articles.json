@@ -1,5 +1,63 @@
 [
   {
+    "id": "level4-unique-slug-1798781624214-1798781688067",
+    "title": "Finding Your Way: Getting Directions on the Tokyo Subway",
+    "subtitle": "Mastering Tokyo's Underground Network",
+    "level": 4,
+    "levelName": "Level 4: Upper-Intermediate Business & Conditional logic",
+    "timeOfDay": "Evening",
+    "publishedAt": "19:00",
+    "description": "Navigating Tokyo's vast subway system can be a challenge, especially for those unfamiliar with the intricate network. This article provides practical guidance and Japanese phrases for confidently requesting directions in a subway station, even as the evening rush hour engulfs Tokyo's underground.",
+    "byline": "By Emma Sterling, Culture Desk",
+    "introduction": "The Tokyo subway system is a labyrinthine marvel, seamlessly weaving through the city's bustling arteries and vibrant districts.  From the iconic Shibuya crossing to the serene Meiji Shrine, Tokyo's subway stations offer a glimpse into the city's multifaceted character.  However, for those unfamiliar with the station maps and intricate route network, finding your way can feel daunting.  This article guides you through the essential phrases and techniques to confidently navigate even the busiest stations. ",
+    "grammarExplanation": "This article will explore the nuances of Japanese grammar, including the use of particles, grammatical tenses, and sentence structure.  We will delve into the nuances of Japanese speech patterns in a subway environment, such as the importance of directness and formality in asking for directions. ",
+    "postIts": [
+      {
+        "id": "p1",
+        "color": "blue",
+        "title": "Vocabulary: 出る",
+        "japanese": "出る",
+        "kana": "Doru",
+        "romaji": "Doru",
+        "english": "Go out/ Exit",
+        "explanation": "This word is often used to denote leaving a building or station. It emphasizes movement away from the current situation.",
+        "exampleJp": "この駅を出ますか？",
+        "exampleEn": "Are you going to leave this station?",
+        "tip": "It implies a clear intention to leave the station and suggests you want directions to another station."
+      },
+      {
+        "id": "p2",
+        "color": "green",
+        "title": "Vocabulary: 地下駅",
+        "japanese": "地下駅",
+        "kana": "Chikage-eki",
+        "romaji": "Chikage-eki",
+        "english": "Subway station/ Underground station",
+        "explanation": "This is a key word in Japanese. It refers to the underground nature of the subway system. Learning to identify subway stations using this term will enhance your understanding of the system.",
+        "exampleJp": "この駅は地下駅ですか？",
+        "exampleEn": "Is this station underground?",
+        "tip": "You can use this term to clarify your need for underground station directions."
+      }
+    ],
+    "culturalInsight": "Navigating Tokyo's subway system is an integral part of the city's experience. It provides a glimpse into the social fabric, where people seamlessly navigate through crowded spaces.  The system's efficient design and cultural significance reflect a deep understanding of urban planning and the importance of accessibility for everyday life. The Japanese approach to public transportation fosters a sense of community and shared responsibility for the environment.",
+    "quiz": {
+      "question": "What does the word '出る' (Doru) signify in the context of subway directions?",
+      "options": [
+        "To return to a previous station",
+        "To enter a station",
+        "To leave a station",
+        "To find the entrance"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "The word '出る' (Doru) means 'to leave' or 'to exit' in Japanese, and it's an essential term for requesting directions in a subway station.  It indicates your intention to leave the current location."
+    },
+    "schemaMarkup": "```json\n<script type=\"application/ld+json\">\n{  \"@context\": \"http://schema.org/\",  \"@type\": \"Article\",  \"headline\": \"Finding Your Way: Getting Directions on the Tokyo Subway\",  \"description\": \"Navigating Tokyo's vast subway system can be a challenge, especially for those unfamiliar with the intricate network. This article provides practical guidance and Japanese phrases for confidently requesting directions in a subway station, even as the evening rush hour engulfs Tokyo's underground.  \",  \"author\": \"Emma Sterling\",  \"publisher\": { \"@type\": \"Organization\",  \"name\": \"The London Evening Standard\" },  \"mainEntityOfPage\": { \"@type\": \"Place\",  \"name\": \"The London Evening Standard\"  },  \"datePublished\": \"19:00\"  },  </script>\n```",
+    "imagePrompt": "A detailed artistic illustration of a Tokyo subway map with the Tokyo cityscape in the background. Emphasize the bustling atmosphere and use of neon lights.",
+    "thumbnailUrl": "/images/level4-unique-slug-1798781624214-1798781688067.jpg",
+    "thumbnailAlt": "A detailed artistic illustration of a Tokyo subway map with the Tokyo cityscape in the background. Emphasize the bustling atmosphere and use of neon lights.",
+    "isVerified": true
+  },
+  {
     "id": "level3-navigating-kyoto-1798751903362",
     "title": "Navigating Kyoto: Expressing Where You Want to Go",
     "subtitle": "Using '~tai' to smoothly share your travel wishes",
