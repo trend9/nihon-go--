@@ -1,5 +1,63 @@
 [
   {
+    "id": "level3-unique-slug-1798895196017-1798895349061",
+    "title": "Navigating Japanese Dining Etiquette and Savoring Seasonal Delights",
+    "subtitle": "Embracing the Art of Japanese Cuisine",
+    "level": 3,
+    "levelName": "Level 3: Intermediate Sentences & Desires",
+    "timeOfDay": "Afternoon",
+    "publishedAt": "15:00",
+    "description": "This article provides an in-depth exploration of the fascinating world of Japanese dining etiquette. Learn how to navigate the social customs, order seasonal dishes, and experience the essence of Japanese culinary art.",
+    "byline": "By Kenji Sato, Tokyo Bureau",
+    "introduction": "Welcome to a world of delicate flavors and refined etiquette. The Japanese art of dining is much more than just a meal; it's a cultural experience that combines culinary finesse with a sense of respect and elegance. As you delve into this article, you'll discover the intricate rules of Japanese dining etiquette and how to navigate these customs to truly savor the exquisite flavors of seasonal dishes.  From the proper ways to use chopsticks to understanding the significance of bowing, we'll guide you through the nuances of Japanese dining etiquette.  As the saying goes, 'Dining is an art, and respect is the brushstroke.'\n",
+    "grammarExplanation": "This article features intermediate-level Japanese sentence structure, including the use of conditional clauses, polite phrases, and the inclusion of indirect object pronouns. The use of informal expressions like 'Let's try' (トライしてみましょう) and 'I'd love to' (興味があります) further demonstrates an understanding of the conversational flow in Japanese. ",
+    "postIts": [
+      {
+        "id": "p-vocabulary-lunch-20231027-1",
+        "color": "yellow",
+        "title": "Vocabulary: 今日のランチ",
+        "japanese": "今日はランチ",
+        "kana": "kyou wa ranch",
+        "romaji": "kyō wa rantsu",
+        "english": "Today's lunch",
+        "explanation": "Lunch in Japanese is a distinct social affair, often enjoyed in a relaxed manner. This phrase signifies the time of the lunch.",
+        "exampleJp": "今日はランチに行きます。",
+        "exampleEn": "I'm going to have lunch today.",
+        "tip": "Lunch in Japan is often a relaxed affair. Use this phrase when you are looking to enjoy a casual lunch."
+      },
+      {
+        "id": "p-vocabulary-おせち",
+        "color": "pink",
+        "title": "Vocabulary: おせち",
+        "japanese": "おせち料理",
+        "kana": "osechi ryo",
+        "romaji": "osechi ryō",
+        "english": " osechi cuisine",
+        "explanation": " osechi cuisine is a traditional Japanese cuisine that is served during New Year's celebration. This vocabulary captures the essence of traditional Japanese New Year's meals. ",
+        "exampleJp": "おせち料理を食べます。",
+        "exampleEn": "We're going to eat osechi cuisine.",
+        "tip": "Osechi is a symbolic meal representing a year's worth of wishes. It is often served during New Year's celebrations."
+      }
+    ],
+    "culturalInsight": "Japanese dining is more than just consuming a meal; it's a cultural experience. The focus on food, the importance of social interaction, and the meticulous attention to etiquette are integral parts of Japanese culture. For example, the art of 'wagashi' or Japanese sweets plays a crucial role in traditional Japanese celebrations, adding a delightful touch to everyday life.  It's a cultural practice that emphasizes the importance of shared moments and cultural connection through the medium of food.\n",
+    "quiz": {
+      "question": "What is a key element of Japanese dining etiquette regarding conversation?",
+      "options": [
+        "Talking while eating is encouraged.",
+        "Conversation is limited to topics of business.",
+        "Silence is golden; avoid talking during meals.",
+        "Conversations are best kept light and family-friendly."
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The Japanese culture embraces a respectful and quiet atmosphere during meals. While it's not strictly forbidden to speak during meals, there is a general emphasis on maintaining silence to avoid interrupting others. The focus is on the conversation to savor the moment and enjoy the food. This is a crucial part of understanding the etiquette. "
+    },
+    "schemaMarkup": "{\"type\":\"Article\"}",
+    "imagePrompt": "A photo of a traditional Japanese meal, with steaming bowls of rice, seasonal ingredients, and a group of people enjoying a relaxed meal. Include a close-up of chopsticks holding a piece of sushi, a bowl of miso soup, and a colorful plate of seasonal vegetables and fruits. Focus on the cultural ambiance and food presentation.",
+    "thumbnailUrl": "/images/level3-unique-slug-1798895196017-1798895349061.jpg",
+    "thumbnailAlt": "A photo of a traditional Japanese meal, with steaming bowls of rice, seasonal ingredients, and a group of people enjoying a relaxed meal. Include a close-up of chopsticks holding a piece of sushi, a bowl of miso soup, and a colorful plate of seasonal vegetables and fruits. Focus on the cultural ambiance and food presentation.",
+    "isVerified": true
+  },
+  {
     "id": "level2-ordering-coffee-1798866150550",
     "title": "Ordering Coffee in Tokyo: The Power of 'Kore o kudasai'",
     "subtitle": "Mastering simple requests for your late-morning coffee run",
